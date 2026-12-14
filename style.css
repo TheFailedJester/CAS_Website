@@ -139,7 +139,7 @@ a {
   margin-bottom: 5%;
   background-color: black;
   text-align: center;
-  border: 2px black solid;
+  border: px black solid;
   border-radius: 20px;
   box-shadow: 2px 2px 7px rgb(177, 177, 177), -2px -2px 7px rgb(177, 177, 177);
 }
