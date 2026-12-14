@@ -46,7 +46,7 @@ a {
 @media screen and (max-width: 400px) {
   .name {
     height: 10%;
-    width: 30%;
+    width: 25%;
     border-radius: 30px;
   }
 }
