@@ -19,7 +19,7 @@ body {
   margin: 2%;
   flex-wrap: wrap;
 
-  height: 80%;
+  height: 70%;
 }
 
 .name {
@@ -47,6 +47,6 @@ a {
   .name {
     height: 10%;
     width: 25%;
-    border-radius: 30px;
+    border-radius: 20px;
   }
 }
